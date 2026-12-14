@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "type": "rich",
+  "provider_name": "DUXGG.FUN",
+  "provider_url": "https://duxgg.fun/",
+  "components": [
+    {
+      "type": 1,
+      "components": [
+        {
+          "type": 2,
+          "style": 5,
+          "label": "CHECK MY PORTFOLIO",
+          "url": "https://duxgg.fun/",
+          "emoji": {
+            "id": "1581938305480532118",
+            "name": "duxgicon"
+          }
+        },
+        {
+          "type": 2,
+          "style": 5,
+          "label": "CIRUS STUDIO",
+          "url": "https://cirus.studio/",
+          "emoji": {
+            "id": "1581938048856231946",
+            "name": "CirusLogo"
+          }
+        }
+      ]
+    }
+  ]
+}
